@@ -55,7 +55,10 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 /* ─── HERO ─── */
 .hero{position:relative;height:78vh;min-height:520px;max-height:740px;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .hero-video-bg{position:absolute;inset:0;overflow:hidden}
-.hero-video-bg video{position:absolute;top:0;left:50%;width:auto;min-width:100%;height:100%;object-fit:cover;object-position:center 10%;transform:translateX(-50%) scale(1.06)}
+.hero-poster{position:absolute;top:0;left:50%;width:auto;min-width:100%;height:100%;object-fit:cover;object-position:center 10%;transform:translateX(-50%) scale(1.06);z-index:0;transition:opacity 0.8s ease}
+.hero-poster.hidden{opacity:0;pointer-events:none}
+.hero-video-bg video{position:absolute;top:0;left:50%;width:auto;min-width:100%;height:100%;object-fit:cover;object-position:center 10%;transform:translateX(-50%) scale(1.06);z-index:0;opacity:0;transition:opacity 0.8s ease}
+.hero-video-bg video.ready{opacity:1}
 .hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,11,9,0.50) 0%,rgba(13,11,9,0.60) 40%,rgba(13,11,9,0.85) 100%);z-index:1}
 .hero-content{position:relative;z-index:2;text-align:center;max-width:840px;padding:80px 24px 48px}
 .hero-badge{display:inline-flex;align-items:center;gap:8px;margin-bottom:20px;padding:6px 18px;border:1px solid var(--line);border-radius:2px;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent)}
@@ -325,7 +328,8 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 <!-- HERO -->
 <section class="hero" id="hero">
   <div class="hero-video-bg">
-    <video autoplay muted loop playsinline preload="auto">
+    <img src="f10.jpeg" alt="Koza Villası Dış Cephe" class="hero-poster" id="heroPoster">
+    <video autoplay muted loop playsinline preload="auto" id="heroVideo">
       <source src="herovideo.mp4" type="video/mp4">
     </video>
   </div>
@@ -861,6 +865,15 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       document.getElementById('floor-'+tab.dataset.floor).classList.add('active');
     });
   });
+
+  var heroVideo=document.getElementById('heroVideo');
+  var heroPoster=document.getElementById('heroPoster');
+  if(heroVideo&&heroPoster){
+    heroVideo.addEventListener('canplay',function(){
+      heroVideo.classList.add('ready');
+      heroPoster.classList.add('hidden');
+    },{once:true});
+  }
 
   var video=document.getElementById('villaVideo');
   var playBtn=document.getElementById('videoPlayBtn');
