@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Koza Villası — Zekeriyaköy | GO Partners Luxury Real Estate</title>
+<meta name="description" content="Zekeriyaköy'de eşsiz modern mimari anlayışıyla komple yenilenmiş, 500 m2 arsada 420 m2 kapalı alanlı, 5+2, tuzlu havuzlu satılık müstakil Koza Villası. GO Partners | Keller Williams Platin">
+<meta property="og:title" content="Koza Villası — Zekeriyaköy'de Satılık Lüks Villa">
+<meta property="og:description" content="500 m2 arsa, 420 m2 kapalı alan, 5 oda 2 salon, ısıtmalı tuzlu su havuzu. Tamamen yenilenmiş müstakil villa.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0D0B09;--bg2:#1A1714;--bg3:#141210;
+  --accent:#C8956C;--accent-hover:#D4A57E;--accent-dark:#A87A55;
+  --white:#FFFFFF;--text:#E8E4E0;--text2:#9A9590;--text3:#6B6560;
+  --line:rgba(200,149,108,0.25);
+  --ff-heading:'Playfair Display',Georgia,serif;
+  --ff-body:'Inter',system-ui,sans-serif;
+  --ease:cubic-bezier(0.25,0.46,0.45,0.94);
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--ff-body);background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+
+.container{width:100%;max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* ─── NAVIGATION ─── */
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:20px 0;transition:all 0.4s var(--ease)}
+.nav.scrolled{background:rgba(13,11,9,0.92);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:14px 0;border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between}
+.nav-logo img{height:40px;width:auto;transition:height 0.3s}
+.nav.scrolled .nav-logo img{height:34px}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{font-size:13px;font-weight:400;letter-spacing:0.08em;text-transform:uppercase;color:var(--text2);transition:color 0.3s}
+.nav-links a:hover{color:var(--accent)}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;padding:10px 24px;background:var(--accent);color:var(--bg);font-size:13px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;border-radius:2px;transition:all 0.3s}
+.nav-cta:hover{background:var(--accent-hover);transform:translateY(-1px)}
+.nav-cta svg{width:16px;height:16px}
+.hamburger{display:none;flex-direction:column;gap:5px;padding:8px;cursor:pointer}
+.hamburger span{display:block;width:24px;height:2px;background:var(--white);transition:all 0.3s}
+.hamburger.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.hamburger.active span:nth-child(2){opacity:0}
+.hamburger.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+.mobile-menu{display:none;position:fixed;inset:0;background:rgba(13,11,9,0.97);z-index:999;flex-direction:column;align-items:center;justify-content:center;gap:32px;opacity:0;pointer-events:none;transition:opacity 0.4s}
+.mobile-menu.open{opacity:1;pointer-events:all}
+.mobile-menu a{font-family:var(--ff-heading);font-size:24px;color:var(--text);transition:color 0.3s}
+.mobile-menu a:hover{color:var(--accent)}
+
+/* ─── HERO ─── */
+.hero{position:relative;height:78vh;min-height:520px;max-height:740px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero-video-bg{position:absolute;inset:0;overflow:hidden}
+.hero-poster{position:absolute;top:0;left:50%;width:auto;min-width:100%;height:100%;object-fit:cover;object-position:center 10%;transform:translateX(-50%) scale(1.06);z-index:0;transition:opacity 0.8s ease}
+.hero-poster.hidden{opacity:0;pointer-events:none}
+.hero-video-bg video{position:absolute;top:0;left:50%;width:auto;min-width:100%;height:100%;object-fit:cover;object-position:center 10%;transform:translateX(-50%) scale(1.06);z-index:0;opacity:0;transition:opacity 0.8s ease}
+.hero-video-bg video.ready{opacity:1}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,11,9,0.50) 0%,rgba(13,11,9,0.60) 40%,rgba(13,11,9,0.85) 100%);z-index:1}
+.hero-content{position:relative;z-index:2;text-align:center;max-width:840px;padding:80px 24px 48px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;margin-bottom:20px;padding:6px 18px;border:1px solid var(--line);border-radius:2px;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent)}
+.hero-badge::before,.hero-badge::after{content:'';width:16px;height:1px;background:var(--accent)}
+.hero h1{font-family:var(--ff-heading);font-size:clamp(26px,4.2vw,46px);font-weight:400;line-height:1.2;color:var(--white);margin-bottom:12px}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero-sub{font-size:clamp(13px,1.6vw,16px);color:var(--text2);margin-bottom:8px;letter-spacing:0.04em}
+.hero-specs{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:20px 0 28px;font-size:13px;color:var(--text2)}
+.hero-specs span{display:flex;align-items:center;gap:6px}
+.hero-specs .dot{width:4px;height:4px;border-radius:50%;background:var(--accent)}
+.hero-ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.btn-primary{display:inline-flex;align-items:center;gap:10px;padding:14px 32px;background:var(--accent);color:var(--bg);font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;border-radius:2px;transition:all 0.3s;border:2px solid var(--accent)}
+.btn-primary:hover{background:var(--accent-hover);border-color:var(--accent-hover);transform:translateY(-2px);box-shadow:0 8px 30px rgba(200,149,108,0.3)}
+.btn-secondary{display:inline-flex;align-items:center;gap:10px;padding:14px 32px;background:transparent;color:var(--white);font-size:13px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;border:2px solid rgba(255,255,255,0.25);border-radius:2px;transition:all 0.3s}
+.btn-secondary:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.btn-secondary svg,.btn-primary svg{width:18px;height:18px}
+.hero-scroll{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--text3);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;animation:scrollBounce 2s ease-in-out infinite}
+@keyframes scrollBounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
+.hero-scroll svg{width:18px;height:18px;stroke:var(--accent)}
+
+/* ─── FEATURES STRIP ─── */
+.features{padding:64px 0;border-bottom:1px solid var(--line)}
+.features-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.feature-card{text-align:center;padding:20px 10px}
+.feature-icon{width:44px;height:44px;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:50%}
+.feature-icon svg{width:20px;height:20px;stroke:var(--accent);fill:none;stroke-width:1.5}
+.feature-card h4{font-family:var(--ff-heading);font-size:13px;font-weight:500;color:var(--white);margin-bottom:4px}
+.feature-card p{font-size:11px;color:var(--text3)}
+
+/* ─── SECTION HEADERS ─── */
+.section-header{text-align:center;margin-bottom:48px}
+.section-label{display:inline-block;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.section-title{font-family:var(--ff-heading);font-size:clamp(26px,3.5vw,40px);font-weight:400;color:var(--white);line-height:1.25}
+.section-title em{font-style:italic;color:var(--accent)}
+.section-line{width:50px;height:1px;background:var(--accent);margin:20px auto 0}
+
+/* ─── GALLERY ─── */
+.gallery{padding:80px 0;background:var(--bg2)}
+.gallery-intro{max-width:760px;margin:0 auto 28px;text-align:center}
+.gallery-intro p{font-size:15px;color:var(--text2);line-height:1.7}
+.gallery-categories{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:20px}
+.gallery-categories span{padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--text2);background:rgba(255,255,255,0.02)}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:260px;gap:6px}
+.gallery-item{position:relative;overflow:hidden;cursor:pointer;border-radius:2px}
+.gallery-item.wide{grid-column:span 2}
+.gallery-item.tall{grid-row:span 2}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s var(--ease)}
+.gallery-item:hover img{transform:scale(1.08)}
+.gallery-item::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(13,11,9,0.5) 0%,transparent 50%);opacity:0;transition:opacity 0.4s}
+.gallery-item:hover::after{opacity:1}
+.gallery-caption{position:absolute;left:18px;right:18px;bottom:16px;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;opacity:0;transform:translateY(10px);transition:all 0.4s}
+.gallery-item:hover .gallery-caption{opacity:1;transform:translateY(0)}
+.gallery-caption strong{display:block;font-family:var(--ff-heading);font-size:18px;font-weight:500;color:var(--white)}
+.gallery-caption span{display:block;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.68)}
+.gallery-item .zoom-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) scale(0.8);z-index:2;width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:rgba(200,149,108,0.9);border-radius:50%;opacity:0;transition:all 0.4s}
+.gallery-item:hover .zoom-icon{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.gallery-item .zoom-icon svg{width:18px;height:18px;stroke:var(--bg);stroke-width:2}
+
+/* ─── LIGHTBOX ─── */
+.lightbox{display:none;position:fixed;inset:0;z-index:2000;background:rgba(0,0,0,0.95);align-items:center;justify-content:center}
+.lightbox.active{display:flex}
+.lightbox img{max-width:90vw;max-height:85vh;object-fit:contain;border-radius:4px}
+.lightbox-close{position:absolute;top:24px;right:24px;width:48px;height:48px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.1);border-radius:50%;transition:background 0.3s;cursor:pointer}
+.lightbox-close:hover{background:var(--accent)}
+.lightbox-close svg{width:24px;height:24px;stroke:var(--white);stroke-width:2}
+.lightbox-nav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.08);border-radius:50%;transition:all 0.3s;cursor:pointer}
+.lightbox-nav:hover{background:var(--accent)}
+.lightbox-nav svg{width:24px;height:24px;stroke:var(--white);stroke-width:2}
+.lightbox-prev{left:24px}
+.lightbox-next{right:24px}
+.lightbox-counter{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);font-size:14px;color:var(--text2);letter-spacing:0.1em}
+
+/* ─── FLOOR PLANS ─── */
+.floors{padding:80px 0}
+.floors-overview{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:36px}
+.floors-stat{padding:18px 18px 16px;background:var(--bg2);border:1px solid rgba(255,255,255,0.05);border-radius:6px}
+.floors-stat strong{display:block;font-family:var(--ff-heading);font-size:28px;font-weight:500;color:var(--accent);line-height:1}
+.floors-stat span{display:block;margin-top:10px;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--text2)}
+.floor-tabs{display:flex;justify-content:center;gap:4px;margin-bottom:40px;flex-wrap:wrap}
+.floor-tab{padding:12px 24px;font-size:13px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;color:var(--text3);border:1px solid rgba(255,255,255,0.08);border-radius:2px;transition:all 0.3s;cursor:pointer}
+.floor-tab:hover{color:var(--text);border-color:var(--line)}
+.floor-tab.active{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.floor-content{display:none;animation:fadeUp 0.5s var(--ease)}
+.floor-content.active{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.floor-header{display:flex;align-items:baseline;gap:16px;margin-bottom:28px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.floor-header h3{font-family:var(--ff-heading);font-size:26px;font-weight:400;color:var(--white)}
+.floor-header .floor-area{font-family:var(--ff-heading);font-size:22px;font-style:italic;color:var(--accent)}
+.floor-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,0.95fr);gap:24px;align-items:start}
+.floor-rooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.floor-room{display:flex;align-items:center;gap:14px;padding:18px;background:var(--bg2);border:1px solid rgba(255,255,255,0.04);border-radius:4px;transition:border-color 0.3s}
+.floor-room:hover{border-color:var(--line)}
+.floor-room-icon{width:38px;height:38px;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:rgba(200,149,108,0.1);border-radius:50%}
+.floor-room-icon svg{width:16px;height:16px;stroke:var(--accent);fill:none;stroke-width:1.5}
+.floor-room-name{font-size:14px;font-weight:500;color:var(--white)}
+.floor-room-size{font-size:12px;color:var(--accent);margin-top:2px}
+.floor-aside{padding:24px;background:linear-gradient(180deg,rgba(200,149,108,0.10) 0%,rgba(255,255,255,0.02) 100%);border:1px solid var(--line);border-radius:6px}
+.floor-aside-label{display:block;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.floor-aside h4{font-family:var(--ff-heading);font-size:24px;font-weight:500;color:var(--white);margin-bottom:12px}
+.floor-aside p{font-size:14px;line-height:1.7;color:var(--text2);margin-bottom:18px}
+.floor-aside ul{list-style:none;display:grid;gap:10px}
+.floor-aside li{display:flex;justify-content:space-between;gap:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,0.06);font-size:13px;color:var(--text2)}
+.floor-aside li strong{font-weight:600;color:var(--white)}
+.floor-note{margin-top:28px;padding:18px 22px;background:rgba(200,149,108,0.08);border-left:3px solid var(--accent);border-radius:0 4px 4px 0;font-size:14px;color:var(--text2);font-style:italic}
+
+/* ─── VIDEO ─── */
+.video-section{padding:80px 0;background:var(--bg2)}
+.video-wrapper{position:relative;width:min(100%,420px);margin:0 auto;border-radius:10px;overflow:hidden;aspect-ratio:9/16;background:#000;box-shadow:0 20px 60px rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.06)}
+.video-wrapper video{width:100%;height:100%;object-fit:cover;object-position:center center}
+.video-play-btn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:72px;height:72px;display:flex;align-items:center;justify-content:center;background:rgba(200,149,108,0.9);border-radius:50%;cursor:pointer;transition:all 0.4s;z-index:2}
+.video-play-btn:hover{background:var(--accent);transform:translate(-50%,-50%) scale(1.1)}
+.video-play-btn svg{width:28px;height:28px;fill:var(--bg);margin-left:3px}
+.video-play-btn.hidden{opacity:0;pointer-events:none}
+
+/* ─── LOCATION ─── */
+.location{padding:80px 0}
+.location-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.location-img{border-radius:4px;overflow:hidden;aspect-ratio:4/3}
+.location-img img{width:100%;height:100%;object-fit:cover}
+.location-text .section-label{text-align:left;display:block}
+.location-text h2{font-family:var(--ff-heading);font-size:clamp(26px,3.2vw,38px);font-weight:400;color:var(--white);line-height:1.25;margin:14px 0 20px}
+.location-text h2 em{font-style:italic;color:var(--accent)}
+.location-text p{color:var(--text2);margin-bottom:14px;font-size:15px;line-height:1.7}
+.location-highlight{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:12px 20px;background:rgba(200,149,108,0.1);border:1px solid var(--line);border-radius:4px;font-family:var(--ff-heading);font-size:15px;color:var(--accent)}
+.location-highlight svg{width:18px;height:18px;stroke:var(--accent);fill:none;stroke-width:1.5}
+
+/* ─── CTA SECTION ─── */
+.cta-section{position:relative;padding:80px 0;background:linear-gradient(135deg,var(--bg2) 0%,var(--bg3) 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;isolation:isolate}
+.cta-section::before{content:'';position:absolute;inset:0;background:url('/assets/GoEkip_Foto-DpPIV4Er.jpeg') center/cover no-repeat;opacity:0.18;transform:scale(1.05);z-index:-2}
+.cta-section::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,12,10,0.90) 0%,rgba(15,12,10,0.78) 40%,rgba(15,12,10,0.92) 100%);z-index:-1}
+.cta-inner{text-align:center;max-width:720px;margin:0 auto;position:relative}
+.cta-inner .section-label{margin-bottom:16px}
+.cta-inner h2{font-family:var(--ff-heading);font-size:clamp(26px,3.5vw,40px);font-weight:400;color:var(--white);line-height:1.3;margin-bottom:16px}
+.cta-inner h2 em{font-style:italic;color:var(--accent)}
+.cta-inner>p{color:var(--text2);font-size:15px;margin-bottom:36px}
+.cta-buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-bottom:40px}
+
+/* ─── TEAM CARD ─── */
+.team-card{position:relative;display:flex;align-items:center;gap:24px;padding:28px 32px;background:rgba(12,10,9,0.56);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(200,149,108,0.28);border-radius:6px;margin:0 auto;max-width:640px;text-align:left;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,0.18)}
+.team-card-photo{width:92px;height:92px;border-radius:50%;overflow:hidden;flex-shrink:0;border:2px solid rgba(255,255,255,0.2);box-shadow:0 10px 30px rgba(0,0,0,0.22)}
+.team-card-photo img{width:100%;height:100%;object-fit:cover}
+.team-card-info h4{font-family:var(--ff-heading);font-size:20px;color:var(--white);margin-bottom:4px}
+.team-card-info p{font-size:13px;color:var(--text2);margin-bottom:2px}
+.team-card-info .agent-phone{color:var(--accent);font-weight:500;font-size:15px;display:inline-block;margin-top:4px}
+
+/* ─── BRAND LOGOS ─── */
+.brand-logos{display:flex;justify-content:center;align-items:center;gap:40px;margin-top:40px;flex-wrap:wrap}
+.brand-logos img{height:34px;width:auto;opacity:0.72;transition:opacity 0.3s;filter:brightness(0) invert(1)}
+.brand-logos img:hover{opacity:0.8}
+.brand-logos img.no-invert{filter:none}
+
+.cta-badges{display:flex;justify-content:center;gap:20px;margin-top:32px;flex-wrap:wrap}
+.cta-badge{display:flex;align-items:center;gap:8px;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--text3)}
+.cta-badge svg{width:14px;height:14px;stroke:var(--accent);fill:none;stroke-width:1.5}
+
+/* ─── FOOTER ─── */
+.footer{padding:40px 0;border-top:1px solid rgba(255,255,255,0.05)}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px}
+.footer-logo img{height:30px;opacity:0.6;transition:opacity 0.3s}
+.footer-logo img:hover{opacity:1}
+.footer-text{font-size:12px;color:var(--text3);text-align:center;flex:1}
+.footer-text a{color:var(--text2);transition:color 0.3s}
+.footer-text a:hover{color:var(--accent)}
+.footer-right{font-size:11px;color:var(--text3)}
+
+/* ─── STICKY MOBILE CTA ─── */
+.mobile-cta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:900;padding:10px 14px;background:rgba(13,11,9,0.95);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--line)}
+.mobile-cta-inner{display:flex;gap:8px}
+.mobile-cta-inner a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:13px;font-size:13px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;border-radius:2px;transition:all 0.3s}
+.mobile-cta-call{background:var(--accent);color:var(--bg)}
+.mobile-cta-wp{background:transparent;color:var(--white);border:1px solid rgba(255,255,255,0.2)}
+.mobile-cta-inner a svg{width:18px;height:18px}
+
+/* ─── SCROLL ANIMATIONS ─── */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 0.7s var(--ease),transform 0.7s var(--ease)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-delay-1{transition-delay:0.1s}
+.reveal-delay-2{transition-delay:0.2s}
+.reveal-delay-3{transition-delay:0.3s}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:1024px){
+  .features-grid{grid-template-columns:repeat(3,1fr)}
+  .gallery-grid{grid-template-columns:repeat(3,1fr);grid-auto-rows:200px}
+  .location-grid{grid-template-columns:1fr;gap:36px}
+  .floors-overview{grid-template-columns:repeat(2,1fr)}
+  .floor-layout{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .nav-links,.nav-cta-wrap{display:none}
+  .hamburger{display:flex}
+  .mobile-menu{display:flex}
+  .mobile-cta{display:block}
+  body{padding-bottom:68px}
+  .hero{height:70vh;min-height:460px;max-height:600px}
+  .hero-specs{display:none}
+  .hero-video-bg video{transform:translateX(-50%) scale(1.4);object-position:center 5%}
+  .features-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:180px}
+  .gallery-item.wide{grid-column:span 2}
+  .gallery-item.tall{grid-row:span 1}
+  .gallery-caption{opacity:1;transform:none}
+  .gallery-caption strong{font-size:15px}
+  .floor-tabs{gap:4px}
+  .floor-tab{padding:8px 12px;font-size:10px}
+  .floor-rooms{grid-template-columns:1fr}
+  .floors-overview{grid-template-columns:repeat(2,1fr)}
+  .hero-ctas{flex-direction:column;align-items:center}
+  .btn-primary,.btn-secondary{width:100%;max-width:300px;justify-content:center}
+  .team-card{flex-direction:column;text-align:center;padding:24px 20px}
+  .team-card-info{text-align:center}
+  .cta-buttons{flex-direction:column;align-items:center}
+  .footer-inner{flex-direction:column;text-align:center}
+  .brand-logos{gap:24px}
+  .brand-logos img{height:24px}
+}
+@media(max-width:480px){
+  .features-grid{grid-template-columns:repeat(2,1fr);gap:6px}
+  .feature-card{padding:14px 6px}
+  .gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:160px}
+  .gallery-categories{gap:8px}
+  .gallery-categories span{padding:7px 11px}
+  .floors-overview{grid-template-columns:1fr}
+  .hero{height:65vh;min-height:400px}
+  .hero h1{font-size:24px}
+  .hero-content{padding:70px 16px 36px}
+  .video-wrapper{width:min(100%,340px)}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#hero" class="nav-logo">
+      <img src="/assets/Beyaz_GOLogo_1-Bvm_MgUq.png" alt="GO Partners Luxury Real Estate" loading="eager">
+    </a>
+    <div class="nav-links">
+      <a href="#ozellikler">Özellikler</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#katlar">Kat Planı</a>
+      <a href="#video">Video Tur</a>
+      <a href="#iletisim">İletişim</a>
+    </div>
+    <div class="nav-cta-wrap">
+      <a href="tel:+905322074792" class="nav-cta">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        Hemen Ara
+      </a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menü">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#ozellikler" onclick="closeMobile()">Özellikler</a>
+  <a href="#galeri" onclick="closeMobile()">Galeri</a>
+  <a href="#katlar" onclick="closeMobile()">Kat Planı</a>
+  <a href="#video" onclick="closeMobile()">Video Tur</a>
+  <a href="#iletisim" onclick="closeMobile()">İletişim</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-video-bg">
+    <img src="/assets/f10-PGCPCw3G.jpeg" alt="Koza Villası Dış Cephe" class="hero-poster" id="heroPoster">
+    <video autoplay muted loop playsinline preload="auto" id="heroVideo">
+      <source src="/assets/herovideo-BCtq0CpX.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Zekeriyaköy</div>
+    <h1>Eşsiz Modern Mimari ile<br>Komple Yenilenmiş<br><em>Koza Villası</em></h1>
+    <p class="hero-sub">Satılık Müstakil Villa · Oturuma Hazır</p>
+    <div class="hero-specs">
+      <span>500 m&sup2; Arsa</span>
+      <span><span class="dot"></span></span>
+      <span>420 m&sup2; Kapalı Alan</span>
+      <span><span class="dot"></span></span>
+      <span>5+2</span>
+      <span><span class="dot"></span></span>
+      <span>4 Kat</span>
+      <span><span class="dot"></span></span>
+      <span>Tuzlu Su Havuzu</span>
+    </div>
+    <div class="hero-ctas">
+      <a href="https://wa.me/905322074792?text=Merhaba%2C%20Koza%20Villas%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." class="btn-primary" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+        WhatsApp ile Bilgi Alın
+      </a>
+      <a href="tel:+905322074792" class="btn-secondary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        Özgür Alp'i Arayın
+      </a>
+    </div>
+  </div>
+  <a href="#ozellikler" class="hero-scroll">
+    <span>Keşfet</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+  </a>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="ozellikler">
+  <div class="container">
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h4>Komple Yenilenmiş</h4>
+        <p>Tamamen modernize</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-1">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h2a2 2 0 012 2v9a2 2 0 01-2 2H6"/><path d="M2 16h15"/></svg>
+        </div>
+        <h4>Otomatik Garaj</h4>
+        <p>Otomatik kapılı otopark</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-2">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h4>Güvenlik Sistemi</h4>
+        <p>Kurulu ve aktif</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-1">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><path d="M2 12h6l3-9 3 18 3-9h5"/></svg>
+        </div>
+        <h4>Isıtmalı Tuzlu Havuz</h4>
+        <p>Tuzlu su sistemi</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-2">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z"/></svg>
+        </div>
+        <h4>Otomatik Sulama</h4>
+        <p>Bahçe sulama sistemi</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-3">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </div>
+        <h4>Gece Aydınlatması</h4>
+        <p>Bahçe aydınlatma</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="galeri">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">Galeri</span>
+      <h2 class="section-title">Villayı <em>Keşfedin</em></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="gallery-intro reveal">
+      <p>Dış cepheden iç mekana, yaşam alanlarından özel detaylara kadar villanın tüm akışını tek bakışta görebileceğiniz seçili kareler.</p>
+      <div class="gallery-categories">
+        <span>Dış Cephe</span>
+        <span>Havuz</span>
+        <span>Salon</span>
+        <span>Yatak Odaları</span>
+        <span>Banyolar</span>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item wide tall reveal" data-index="0">
+        <img src="/assets/f10-PGCPCw3G.jpeg" alt="Koza Villası Dış Cephe" loading="lazy">
+        <div class="gallery-caption"><div><span>Dış Cephe</span><strong>Villa Girişi</strong></div></div>
+        <span class="zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+      </div>
+      <div class="gallery-item reveal" data-index="1">
+        <img src="/assets/f11-Bx5gSLsF.jpeg" alt="Havuz Alanı" loading="lazy">
+        <div class="gallery-caption"><div><span>Havuz</span><strong>Tuzlu Su Havuzu</strong></div></div>
+        <span class="zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+      </div>
+      <div class="gallery-item reveal" data-index="2">
+        <img src="/assets/f9-wLv5dFTV.jpeg" alt="Ana Salon" loading="lazy">
+        <div class="gallery-caption"><div><span>Salon</span><strong>Oturma Alanı</strong></div></div>
+        <span class="zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+      </div>
+      <div class="gallery-item reveal" data-index="3">
+        <img src="/assets/f6-CuHRgzfz.jpeg" alt="Salon ve Yemek Alanı" loading="lazy">
+        <div class="gallery-caption"><div><span>Salon</span><strong>Açık Yaşam Alanı</strong></div></div>
+        <span class="zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+      </div>
+      <div class="gallery-item reveal" data-index="4">
+        <img src="/assets/f7-6fW08Acn.jpeg" alt="Salon Genel Görünüm" loading="lazy">
+        <div class="gallery-caption"><div><span>Salon</span><strong>Şık Geçişler</strong></div></div>
+        <span class="zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+      </div>
+      <div class="gallery-item wide reveal" data-index="5">
+        <img src="/assets/f8-XwFI73uc.jpeg" alt="Yemek ve Oturma Alanı" loading="lazy">
+        <div class="gallery-caption"><div><span>Salon</span><strong>Yemek Bölümü</strong></div></div>
+        <span class="zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+      </div>
+      <div class="gallery-item reveal" data-index="6">
+        <img src="/assets/f5-DeDyhdZx.jpeg" alt="Ebeveyn Yatak Odası" loading="lazy">
+        <div class="gallery-caption"><div><span>Yatak Odası</span><strong>Ebeveyn Bölümü</strong></div></div>
+        <span class="zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+      </div>
+      <div class="gallery-item reveal" data-index="7">
+        <img src="/assets/f3-tQTFVQfC.jpeg" alt="Yatak Odası" loading="lazy">
+        <div class="gallery-caption"><div><span>Yatak Odası</span><strong>Oda Yerleşimi</strong></div></div>
+        <span class="zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+      </div>
+      <div class="gallery-item reveal" data-index="8">
+        <img src="/assets/f4-DrAI52tz.jpeg" alt="Yatak Odası Detay" loading="lazy">
+        <div class="gallery-caption"><div><span>Yatak Odası</span><strong>Özel Detay</strong></div></div>
+        <span class="zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+      </div>
+      <div class="gallery-item reveal" data-index="9">
+        <img src="/assets/f1-BPlrYEWp.jpeg" alt="Modern Banyo" loading="lazy">
+        <div class="gallery-caption"><div><span>Banyo</span><strong>Tasarım Lavabo</strong></div></div>
+        <span class="zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+      </div>
+      <div class="gallery-item reveal" data-index="10">
+        <img src="/assets/f2-B3LwGubY.jpeg" alt="Banyo Detay" loading="lazy">
+        <div class="gallery-caption"><div><span>Banyo</span><strong>Duş Alanı</strong></div></div>
+        <span class="zoom-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Kapat">
+    <svg viewBox="0 0 24 24" fill="none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+      <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Önceki">
+    <svg viewBox="0 0 24 24" fill="none"><polyline points="15 18 9 12 15 6"/></svg>
+  </button>
+  <img src="" alt="" id="lightboxImg">
+  <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Sonraki">
+    <svg viewBox="0 0 24 24" fill="none"><polyline points="9 18 15 12 9 6"/></svg>
+  </button>
+  <div class="lightbox-counter" id="lightboxCounter"></div>
+</div>
+
+<!-- FLOOR PLANS -->
+<section class="floors" id="katlar">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">Kat Detayları</span>
+      <h2 class="section-title">4 Katta <em>420 m&sup2;</em> Kapalı Alan</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="floors-overview reveal">
+      <div class="floors-stat"><strong>500</strong><span>m&sup2; Arsa</span></div>
+      <div class="floors-stat"><strong>420</strong><span>m&sup2; Kapalı Alan</span></div>
+      <div class="floors-stat"><strong>5+2</strong><span>Oda Düzeni</span></div>
+      <div class="floors-stat"><strong>4</strong><span>Kat Yaşamı</span></div>
+    </div>
+    <div class="floor-tabs reveal">
+      <button class="floor-tab active" data-floor="giris">Giriş Kat</button>
+      <button class="floor-tab" data-floor="birinci">1. Kat</button>
+      <button class="floor-tab" data-floor="cati">Çatı Süit</button>
+      <button class="floor-tab" data-floor="bodrum">Bodrum Kat</button>
+    </div>
+
+    <div class="floor-content active" id="floor-giris">
+      <div class="floor-header">
+        <h3>Giriş Kat</h3>
+        <span class="floor-area">110 m&sup2;</span>
+      </div>
+      <div class="floor-layout">
+      <div class="floor-rooms">
+        <div class="floor-room">
+          <div class="floor-room-icon"><svg viewBox="0 0 24 24"><path d="M20 9V6a2 2 0 00-2-2H6a2 2 0 00-2 2v3"/><path d="M2 11v5a2 2 0 002 2h16a2 2 0 002-2v-5a2 2 0 00-4 0v2H6v-2a2 2 0 00-4 0z"/><path d="M4 18v2M20 18v2"/></svg></div>
+          <div><div class="floor-room-name">Salon</div><div class="floor-room-size">Geniş ve ferah</div></div>
+        </div>
+        <div class="floor-room">
+          <div class="floor-room-icon"><svg viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 002-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 00-5 5v6c0 1.1.9 2 2 2h3"/></svg></div>
+          <div><div class="floor-room-name">Açık Mutfak</div><div class="floor-room-size">Salon ile entegre</div></div>
+        </div>
+        <div class="floor-room">
+          <div class="floor-room-icon"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+          <div><div class="floor-room-name">Misafir Tuvaleti</div></div>
+        </div>
+      </div>
+      <aside class="floor-aside">
+        <span class="floor-aside-label">Bu katta</span>
+        <h4>Günlük yaşam akışı</h4>
+        <p>Misafir ağırlamaya ve aile yaşamına uygun ana yaşam katı. Açık mutfak ve salon ilişkisi sayesinde ferah ve akıcı bir kullanım sunar.</p>
+        <ul>
+          <li><span>Ana kullanım</span><strong>Salon + Mutfak</strong></li>
+          <li><span>Ek hacim</span><strong>Misafir WC</strong></li>
+          <li><span>Atmosfer</span><strong>Açık ve davetkar</strong></li>
+        </ul>
+      </aside>
+      </div>
+    </div>
+
+    <div class="floor-content" id="floor-birinci">
+      <div class="floor-header">
+        <h3>1. Kat</h3>
+        <span class="floor-area">95 m&sup2;</span>
+      </div>
+      <div class="floor-layout">
+      <div class="floor-rooms">
+        <div class="floor-room">
+          <div class="floor-room-icon"><svg viewBox="0 0 24 24"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 012 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg></div>
+          <div><div class="floor-room-name">Banyolu Oda</div><div class="floor-room-size">21 m&sup2;</div></div>
+        </div>
+        <div class="floor-room">
+          <div class="floor-room-icon"><svg viewBox="0 0 24 24"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 012 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg></div>
+          <div><div class="floor-room-name">Teraslı Oda</div><div class="floor-room-size">19 m&sup2; + 20 m&sup2; teras</div></div>
+        </div>
+        <div class="floor-room">
+          <div class="floor-room-icon"><svg viewBox="0 0 24 24"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 012 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg></div>
+          <div><div class="floor-room-name">Yatak Odası</div></div>
+        </div>
+        <div class="floor-room">
+          <div class="floor-room-icon"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+          <div><div class="floor-room-name">Banyo</div></div>
+        </div>
+      </div>
+      <aside class="floor-aside">
+        <span class="floor-aside-label">Bu katta</span>
+        <h4>Özel yaşam alanları</h4>
+        <p>Aile bireyleri için ayrılmış odalar, banyolu hacimler ve teras avantajı ile mahremiyet ve konforu bir araya getirir.</p>
+        <ul>
+          <li><span>Öne çıkan oda</span><strong>21 m&sup2; banyolu oda</strong></li>
+          <li><span>Teras</span><strong>20 m&sup2; açık alan</strong></li>
+          <li><span>Kullanım</span><strong>Aile katı</strong></li>
+        </ul>
+      </aside>
+      </div>
+    </div>
+
+    <div class="floor-content" id="floor-cati">
+      <div class="floor-header">
+        <h3>Çatı Süit</h3>
+        <span class="floor-area">75 m&sup2;</span>
+      </div>
+      <div class="floor-layout">
+      <div class="floor-rooms">
+        <div class="floor-room">
+          <div class="floor-room-icon"><svg viewBox="0 0 24 24"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 012 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg></div>
+          <div><div class="floor-room-name">Ebeveyn Süit</div><div class="floor-room-size">Geniş yaşam alanı</div></div>
+        </div>
+        <div class="floor-room">
+          <div class="floor-room-icon"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+          <div><div class="floor-room-name">Ebeveyn Banyosu</div><div class="floor-room-size">Süit ile entegre</div></div>
+        </div>
+      </div>
+      <aside class="floor-aside">
+        <span class="floor-aside-label">Bu katta</span>
+        <h4>Master süit deneyimi</h4>
+        <p>Üst katta konumlanan ebeveyn süiti, villanın en özel ve sakin bölümü olarak premium bir kullanım hissi yaratır.</p>
+        <ul>
+          <li><span>Kullanım tipi</span><strong>Ebeveyn süiti</strong></li>
+          <li><span>Alan hissi</span><strong>Geniş ve özel</strong></li>
+          <li><span>Konfor</span><strong>Entegre banyo</strong></li>
+        </ul>
+      </aside>
+      </div>
+    </div>
+
+    <div class="floor-content" id="floor-bodrum">
+      <div class="floor-header">
+        <h3>Bodrum Kat</h3>
+        <span class="floor-area">75 m&sup2;</span>
+      </div>
+      <div class="floor-layout">
+      <div class="floor-rooms">
+        <div class="floor-room">
+          <div class="floor-room-icon"><svg viewBox="0 0 24 24"><path d="M20 9V6a2 2 0 00-2-2H6a2 2 0 00-2 2v3"/><path d="M2 11v5a2 2 0 002 2h16a2 2 0 002-2v-5a2 2 0 00-4 0v2H6v-2a2 2 0 00-4 0z"/><path d="M4 18v2M20 18v2"/></svg></div>
+          <div><div class="floor-room-name">Salon</div></div>
+        </div>
+        <div class="floor-room">
+          <div class="floor-room-icon"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M12 6v6l4 2"/></svg></div>
+          <div><div class="floor-room-name">Çamaşır Odası</div></div>
+        </div>
+        <div class="floor-room">
+          <div class="floor-room-icon"><svg viewBox="0 0 24 24"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 012 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg></div>
+          <div><div class="floor-room-name">Yatak Odası</div></div>
+        </div>
+        <div class="floor-room">
+          <div class="floor-room-icon"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+          <div><div class="floor-room-name">Banyo</div></div>
+        </div>
+      </div>
+      <aside class="floor-aside">
+        <span class="floor-aside-label">Bu katta</span>
+        <h4>Esnek alt kat çözümü</h4>
+        <p>Ek salon, yatak odası, banyo ve çamaşır odası ile yardımcı yaşam alanı, misafir kullanımına veya çok amaçlı senaryolara uygundur.</p>
+        <ul>
+          <li><span>Ek yaşam</span><strong>Salon</strong></li>
+          <li><span>Servis alanı</span><strong>Çamaşır odası</strong></li>
+          <li><span>Esneklik</span><strong>Misafir / hobi / çalışma</strong></li>
+        </ul>
+      </aside>
+      </div>
+    </div>
+
+    <div class="floor-note reveal">
+      Dilenirse ilave oda veya kış bahçesi yaratılabilir.
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO TOUR -->
+<section class="video-section" id="video">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">Tanıtım Videosu</span>
+      <h2 class="section-title">Villayı <em>Yakından</em> Tanıyın</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="video-wrapper reveal">
+      <video id="villaVideo" preload="metadata" poster="/assets/f10-PGCPCw3G.jpeg" playsinline>
+        <source src="/assets/Gokoza-CBa9rqRP.mp4" type="video/mp4">
+      </video>
+      <button class="video-play-btn" id="videoPlayBtn" aria-label="Videoyu Oynat">
+        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location" id="konum">
+  <div class="container">
+    <div class="location-grid">
+      <div class="location-img reveal">
+        <img src="/assets/f11-Bx5gSLsF.jpeg" alt="Koza Villası Havuz ve Bahçe" loading="lazy">
+      </div>
+      <div class="location-text reveal">
+        <span class="section-label">Konum</span>
+        <h2>Zekeriyaköy'de<br><em>Ayrıcalıklı Yaşam</em></h2>
+        <p>İstanbul'un en prestijli semtlerinden Zekeriyaköy'de, doğayla iç içe, şehrin gürültüsünden uzak ama merkeze kolay ulaşılabilir konumdaki Koza Villası, modern mimari anlayışıyla tamamen yenilenmiştir.</p>
+        <p>500 m&sup2; arsada konumlanan villa, 4 katta toplam 420 m&sup2; kapalı alan ile geniş aileler ve yatırımcılar için ideal bir fırsat sunmaktadır.</p>
+        <div class="location-highlight">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Oturuma Hazır — Hemen Taşınmaya Uygun
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA / CONTACT -->
+<section class="cta-section" id="iletisim">
+  <div class="container">
+    <div class="cta-inner">
+      <span class="section-label">İletişim</span>
+      <h2>Bu Fırsatı <em>Kaçırmayın</em></h2>
+      <p>Zekeriyaköy'ün en özel villalarından biri için hemen iletişime geçin. Detaylı bilgi ve randevu için gayrimenkul danışmanımız Özgür Alp sizi bekliyor.</p>
+      <div class="cta-buttons">
+        <a href="https://wa.me/905322074792?text=Merhaba%2C%20Koza%20Villas%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." class="btn-primary" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          WhatsApp'tan Yazın
+        </a>
+        <a href="tel:+905322074792" class="btn-secondary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          0532 207 47 92
+        </a>
+      </div>
+
+      <div class="team-card">
+        <div class="team-card-photo">
+          <img src="/assets/1-B79YK_qH.png" alt="Özgür Alp">
+        </div>
+        <div class="team-card-info">
+          <h4>Özgür Alp</h4>
+          <p>Gayrimenkul Danışmanı</p>
+          <p>GO Partners | Keller Williams Platin</p>
+          <a href="tel:+905322074792" class="agent-phone">+90 532 207 47 92</a>
+        </div>
+      </div>
+
+      <div class="brand-logos">
+        <img src="/assets/Beyaz_GOLogo_1-Bvm_MgUq.png" alt="GO Partners" class="no-invert">
+        <img src="/assets/kwinter-UO7Sl-81.png" alt="Keller Williams Luxury International" class="no-invert">
+        <img src="/assets/Platin_karma-CrV0CjJV.png" alt="KW Platin &amp; Karma">
+      </div>
+
+      <div class="cta-badges">
+        <div class="cta-badge">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Tek Yetkili
+        </div>
+        <div class="cta-badge">
+          <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          GO Partners
+        </div>
+        <div class="cta-badge">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          Keller Williams Platin
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <a href="#hero" class="footer-logo">
+      <img src="/assets/Beyaz_GOLogo_1-Bvm_MgUq.png" alt="GO Partners">
+    </a>
+    <div class="footer-text">
+      GO Partners | Keller Williams Platin &mdash; <a href="tel:+905322074792">+90 532 207 47 92</a>
+    </div>
+    <div class="footer-right">
+      &copy; 2026 GO Partners
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE CTA -->
+<div class="mobile-cta" id="mobileCta">
+  <div class="mobile-cta-inner">
+    <a href="tel:+905322074792" class="mobile-cta-call">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      Hemen Ara
+    </a>
+    <a href="https://wa.me/905322074792?text=Merhaba%2C%20Koza%20Villas%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." class="mobile-cta-wp" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</div>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  window.addEventListener('scroll',function(){
+    nav.classList.toggle('scrolled',window.scrollY>50);
+  },{passive:true});
+
+  var hamburger=document.getElementById('hamburger');
+  var mobileMenu=document.getElementById('mobileMenu');
+  hamburger.addEventListener('click',function(){
+    hamburger.classList.toggle('active');
+    mobileMenu.classList.toggle('open');
+    document.body.style.overflow=mobileMenu.classList.contains('open')?'hidden':'';
+  });
+  window.closeMobile=function(){
+    hamburger.classList.remove('active');
+    mobileMenu.classList.remove('open');
+    document.body.style.overflow='';
+  };
+
+  var images=[
+    'f10.jpeg','f11.jpeg','f9.jpeg',
+    'f6.jpeg','f7.jpeg','f8.jpeg',
+    'f5.jpeg','f3.jpeg','f4.jpeg',
+    'f1.jpeg','f2.jpeg'
+  ];
+  var currentIndex=0;
+  var lightbox=document.getElementById('lightbox');
+  var lightboxImg=document.getElementById('lightboxImg');
+  var lightboxCounter=document.getElementById('lightboxCounter');
+
+  function openLightbox(idx){
+    currentIndex=idx;
+    updateLightbox();
+    lightbox.classList.add('active');
+    document.body.style.overflow='hidden';
+  }
+  function closeLightbox(){
+    lightbox.classList.remove('active');
+    document.body.style.overflow='';
+  }
+  function updateLightbox(){
+    lightboxImg.src=images[currentIndex];
+    lightboxCounter.textContent=(currentIndex+1)+' / '+images.length;
+  }
+  function nextImage(){currentIndex=(currentIndex+1)%images.length;updateLightbox();}
+  function prevImage(){currentIndex=(currentIndex-1+images.length)%images.length;updateLightbox();}
+
+  document.querySelectorAll('.gallery-item').forEach(function(item){
+    item.addEventListener('click',function(){openLightbox(parseInt(item.dataset.index));});
+  });
+  document.getElementById('lightboxClose').addEventListener('click',closeLightbox);
+  document.getElementById('lightboxNext').addEventListener('click',nextImage);
+  document.getElementById('lightboxPrev').addEventListener('click',prevImage);
+  lightbox.addEventListener('click',function(e){if(e.target===lightbox)closeLightbox();});
+  document.addEventListener('keydown',function(e){
+    if(!lightbox.classList.contains('active'))return;
+    if(e.key==='Escape')closeLightbox();
+    if(e.key==='ArrowRight')nextImage();
+    if(e.key==='ArrowLeft')prevImage();
+  });
+
+  document.querySelectorAll('.floor-tab').forEach(function(tab){
+    tab.addEventListener('click',function(){
+      document.querySelectorAll('.floor-tab').forEach(function(t){t.classList.remove('active');});
+      document.querySelectorAll('.floor-content').forEach(function(c){c.classList.remove('active');});
+      tab.classList.add('active');
+      document.getElementById('floor-'+tab.dataset.floor).classList.add('active');
+    });
+  });
+
+  var heroVideo=document.getElementById('heroVideo');
+  var heroPoster=document.getElementById('heroPoster');
+  if(heroVideo&&heroPoster){
+    heroVideo.addEventListener('canplay',function(){
+      heroVideo.classList.add('ready');
+      heroPoster.classList.add('hidden');
+    },{once:true});
+  }
+
+  var video=document.getElementById('villaVideo');
+  var playBtn=document.getElementById('videoPlayBtn');
+  if(video&&playBtn){
+    playBtn.addEventListener('click',function(){
+      video.play();
+      playBtn.classList.add('hidden');
+      video.setAttribute('controls','true');
+    });
+    video.addEventListener('pause',function(){
+      if(video.currentTime>0){playBtn.classList.remove('hidden');video.removeAttribute('controls');}
+    });
+    video.addEventListener('ended',function(){
+      playBtn.classList.remove('hidden');video.removeAttribute('controls');
+    });
+  }
+
+  var reveals=document.querySelectorAll('.reveal');
+  var observer=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  },{threshold:0.1,rootMargin:'0px 0px -30px 0px'});
+  reveals.forEach(function(el){observer.observe(el);});
+})();
+</script>
+</body>
+</html>
